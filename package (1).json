@@ -1,0 +1,15 @@
+{
+  "name": "studykit",
+  "version": "1.0.0",
+  "description": "StudyKit - CROO provider agent that turns lecture notes into a study pack",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@croo-network/sdk": "0.2.1"
+  }
+}
